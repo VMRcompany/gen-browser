@@ -1,0 +1,6 @@
+{
+  "name": "GenBrowser",
+  "description": "A fully functional web browser proxy with fluid tab-switching animations and security-header-stripping for unblocked iframe previewing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

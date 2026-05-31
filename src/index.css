@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+@theme {
+  --animate-spin-slow: spin 8s linear infinite;
+}
+
+@keyframes progress-loading {
+  0% {
+    transform: scaleX(0);
+  }
+  40% {
+    transform: scaleX(0.64);
+  }
+  80% {
+    transform: scaleX(0.88);
+  }
+  100% {
+    transform: scaleX(1);
+  }
+}
+
+.animate-progress-loading {
+  animation: progress-loading 2s infinite ease-out;
+}
+
+/* Hide scrollbars cleanly in tab selections */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;  /* Firefox */
+}
